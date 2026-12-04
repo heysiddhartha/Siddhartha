@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T07:56:02.764805+00:00",
-  "total_fetched": 1191,
-  "total_clean": 1191,
-  "published": 1191,
+  "updated_at": "2026-12-04T20:50:37.256454+00:00",
+  "total_fetched": 929,
+  "total_clean": 929,
+  "published": 929,
   "sources": {
     "Remote OK": {
       "status": "ok",
@@ -23,8 +23,9 @@
       "error": "HTTP Error 401: Unauthorized"
     },
     "YubHub": {
-      "status": "ok",
-      "items": 0
+      "status": "error",
+      "items": 0,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     "Jobisite India": {
       "status": "error",
