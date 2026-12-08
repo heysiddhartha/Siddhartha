@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T02:00:31.410458+00:00",
-  "total_fetched": 1437,
-  "total_clean": 1437,
-  "published": 1437,
+  "updated_at": "2026-12-08T18:26:17.036756+00:00",
+  "total_fetched": 1438,
+  "total_clean": 1438,
+  "published": 1438,
   "sources": {
     "Remote OK": {
       "status": "ok",
-      "items": 99
+      "items": 100
     },
     "Jobicy": {
       "status": "ok",
