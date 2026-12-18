@@ -767,38 +767,6 @@
   },
   {
     "type": "job",
-    "title": "Senior Brand Manager",
-    "company": "Ergomed",
-    "location": "US Only",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870",
-    "source": "Remote OK",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-12-11T11:20:08+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 73,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Platform Professional Services Senior Consultant - NGSIEM (Remote, IND)",
     "company": "Crowdstrike",
     "location": "India",
@@ -1600,37 +1568,6 @@
     "reasons": [
       "Marketing match",
       "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Content & Copywriter – B2B Tech Marketing",
-    "company": "Blufig",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/blufig/jobs/content-copywriter-b2b-tech-marketing?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "creator",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-20T14:41:43+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 72,
-    "reasons": [
-      "Marketing match",
       "India signal"
     ]
   },
@@ -2458,36 +2395,6 @@
   },
   {
     "type": "job",
-    "title": "Notion Systems Specialist",
-    "company": "Contour Education",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/contour-education/jobs/notion-systems-specialist?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "content",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-11-20T20:34:31+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 66,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Sales Executive - Diagnostics",
     "company": "Avantor",
     "location": "India",
@@ -2736,33 +2643,62 @@
   },
   {
     "type": "job",
-    "title": "Content Marketer",
-    "company": "Pave Bank",
-    "location": "Kuala Lumpur",
-    "location_key": "remote",
+    "title": "Creative Intern",
+    "company": "Give",
+    "location": "India",
+    "location_key": "india",
     "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869",
-    "source": "Remote OK",
+    "url": "https://himalayas.app/companies/give/jobs/creative-intern?utm_source=api",
+    "source": "Himalayas",
     "categories": [
       "marketing",
       "content",
       "social",
-      "sales",
-      "operations",
       "design"
     ],
-    "posted_at": "2026-12-11T08:00:49+00:00",
+    "posted_at": "2026-12-18T02:27:21+00:00",
     "salary": "",
     "stipend": "",
-    "employment_type": "",
+    "employment_type": "Intern",
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "mid",
-    "score": 63,
+    "experience": "fresher",
+    "score": 62,
     "reasons": [
       "Marketing match",
-      "Remote"
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Software Engineer II (ServiceNow Developer)",
+    "company": "Akamai Technologies",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "content",
+      "social",
+      "design"
+    ],
+    "posted_at": "2026-12-17T22:35:15+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 62,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
     ]
   },
   {
@@ -7492,6 +7428,151 @@
       "Marketing match",
       "Fresher-friendly signal",
       "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Customer Project Manager",
+    "company": "DataKrew Pvt. Ltd.",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/datakrew-pvt-ltd/jobs/customer-project-manager-7254654679?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "sales",
+      "operations"
+    ],
+    "posted_at": "2026-12-18T02:05:46+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 52,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior JavaScript Engineer",
+    "company": "Description Ciklum",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-javascript-engineer-2698238091?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "social",
+      "design"
+    ],
+    "posted_at": "2026-12-17T23:48:37+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 52,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Assistant/Deputy Manager – Air Import",
+    "company": "AIT Worldwide Logistics",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/ait-worldwide-logistics/jobs/assistant-deputy-manager-air-import?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "sales",
+      "operations"
+    ],
+    "posted_at": "2026-12-17T22:29:01+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 52,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Order Analyst - 8PM to 5AM IST Shift",
+    "company": "Akamai Technologies",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/order-analyst-8pm-to-5am-ist-shift?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "content",
+      "social",
+      "sales"
+    ],
+    "posted_at": "2026-12-17T22:14:02+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 52,
+    "reasons": [
+      "Content match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Integration Developer & Support Engineer I",
+    "company": "Planview GmbH, Software & Consulting",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/planview-gmbh-software-consulting/jobs/integration-developer-support-engineer-i?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "social",
+      "sales",
+      "operations"
+    ],
+    "posted_at": "2026-12-17T22:07:21+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Other",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 52,
+    "reasons": [
+      "Social match",
+      "Fresher-friendly signal",
+      "India signal"
     ]
   },
   {
@@ -12832,267 +12913,6 @@
   },
   {
     "type": "job",
-    "title": "Variable Compensation Analyst",
-    "company": "Hach",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/hach/jobs/variable-compensation-analyst-2615653166?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2026-11-20T13:27:09+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Field Consultant - NetSuite",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/field-consultant-netsuite?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-20T05:06:40+00:00",
-    "salary": "1016400–1321320 INR / annual",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Project Manager",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/project-manager?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2026-11-20T05:01:20+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Sr Director/Director, BD SME Lead",
-    "company": "AmerisourceBergen",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/amerisourcebergen/jobs/sr-director-director-bd-sme-lead?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "content",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-11-20T03:57:31+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 52,
-    "reasons": [
-      "Content match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Cross-Enterprise Team Lead - Tax Technology",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/cross-enterprise-team-lead-tax-technology?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T23:09:48+00:00",
-    "salary": "2337930–3056130 INR / annual",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "SAP Team Lead",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/sap-team-lead?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T21:29:21+00:00",
-    "salary": "2337930–3056130 INR / annual",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "PMO Team Lead",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/pmo-team-lead?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T20:34:32+00:00",
-    "salary": "2337930–3056130 INR / annual",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Field Consultant - Oracle",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/field-consultant-oracle?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T19:05:52+00:00",
-    "salary": "1016400–1321320 INR / annual",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Field Consultant - Workday",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/field-consultant-workday?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T17:21:20+00:00",
-    "salary": "1016400–1321320 INR / annual",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "AI Platform Developer",
     "company": "Vertex Inc.",
     "location": "India",
@@ -13136,35 +12956,6 @@
     ],
     "posted_at": "2026-11-19T16:17:34+00:00",
     "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Field Consultant - D365",
-    "company": "Vertex Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vertex-inc/jobs/field-consultant-d365?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T15:33:20+00:00",
-    "salary": "1016400–1321320 INR / annual",
     "stipend": "",
     "employment_type": "Full Time",
     "applicants": null,
@@ -14076,6 +13867,35 @@
   },
   {
     "type": "job",
+    "title": "Senior Data & AI Engineer",
+    "company": "Matrix Global",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "social",
+      "design"
+    ],
+    "posted_at": "2026-12-17T22:27:50+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 48,
+    "reasons": [
+      "Marketing match",
+      "Early-career signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Senior Software Engineer",
     "company": "Fortive",
     "location": "India",
@@ -14627,6 +14447,93 @@
   },
   {
     "type": "job",
+    "title": "Strategic Account Executive, France",
+    "company": "GitLab",
+    "location": "Europe",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
+    "source": "Remote OK",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2026-12-17T01:20:07+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 47,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Strategic Account Executive (Hunter)",
+    "company": "Salsify",
+    "location": "US Only",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
+    "source": "Remote OK",
+    "categories": [
+      "marketing",
+      "creator",
+      "sales"
+    ],
+    "posted_at": "2026-12-17T00:40:07+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 47,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Agentic Growth & Conversion Specialist (Remote)",
+    "company": "Decile Group",
+    "location": "US Only",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
+    "source": "Remote OK",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2026-12-17T00:20:33+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 47,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "Remote"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Corporate Account Executive (Remote, NZD)",
     "company": "CrowdStrike",
     "location": "Oceania",
@@ -14710,6 +14617,62 @@
     "reasons": [
       "Marketing match",
       "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Procurement and Imports Associate (Gujarati, Hindi + English) | Remote Night Shi",
+    "company": "Mid South Hotel Supply",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/mid-south-hotel-supply/jobs/procurement-and-imports-associate-gujarati-hindi-english-remote-night-shi?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "operations"
+    ],
+    "posted_at": "2026-12-18T02:26:13+00:00",
+    "salary": "40000–60000 INR / monthly",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 46,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Associate- Cards Operations",
+    "company": "Mashreq",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/mashreq/jobs/senior-associate-cards-operations?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "operations",
+      "design"
+    ],
+    "posted_at": "2026-12-18T01:00:01+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 46,
+    "reasons": [
+      "Operations match",
+      "Fresher-friendly signal",
+      "India signal"
     ]
   },
   {
@@ -15330,34 +15293,6 @@
   },
   {
     "type": "job",
-    "title": "AI Engineer / AI Automation Specialist",
-    "company": "Pavago",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/pavago/jobs/ai-engineer-ai-automation-specialist?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-11-20T08:53:49+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 46,
-    "reasons": [
-      "Operations match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Public Sector Account Executive - UK",
     "company": "Chainguard",
     "location": "UK",
@@ -15414,6 +15349,35 @@
     "reasons": [
       "Social match",
       "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Deal Desk Manager",
+    "company": "ClickHouse",
+    "location": "US Only",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
+    "source": "Remote OK",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "operations"
+    ],
+    "posted_at": "2026-12-17T02:40:07+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 43,
+    "reasons": [
+      "Marketing match",
+      "Remote"
     ]
   },
   {
@@ -15882,31 +15846,58 @@
   },
   {
     "type": "job",
-    "title": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
-    "company": "Protective Life",
-    "location": "US Only",
-    "location_key": "remote",
+    "title": "Security Engineer (Fractional)",
+    "company": "Arcanys",
+    "location": "India",
+    "location_key": "india",
     "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
-    "source": "Remote OK",
+    "url": "https://himalayas.app/companies/arcanys/jobs/security-engineer-fractional?utm_source=api",
+    "source": "Himalayas",
     "categories": [
       "marketing",
       "sales",
       "design"
     ],
-    "posted_at": "2026-12-11T02:00:20+00:00",
+    "posted_at": "2026-12-18T04:01:25+00:00",
     "salary": "",
     "stipend": "",
-    "employment_type": "",
+    "employment_type": "Part Time",
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "fresher",
-    "score": 43,
+    "experience": "mid",
+    "score": 42,
     "reasons": [
       "Marketing match",
-      "Fresher-friendly signal",
-      "Remote"
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Territory Sales Officer",
+    "company": "Unilever",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/unilever/jobs/territory-sales-officer-7923140183?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2026-12-17T22:44:29+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "unknown",
+    "score": 42,
+    "reasons": [
+      "Marketing match",
+      "India signal"
     ]
   },
   {
@@ -20615,96 +20606,12 @@
   },
   {
     "type": "job",
-    "title": "Business Development Executive– Industrial",
-    "company": "Frost & Sullivan",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/frost-sullivan/jobs/business-development-executive-industrial?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-27T17:28:32+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Business Development Executive– Public Sector",
-    "company": "Frost & Sullivan",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/frost-sullivan/jobs/business-development-executive-public-sector?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-27T17:28:31+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Business Development Executive– Health Care",
     "company": "Frost & Sullivan",
     "location": "India",
     "location_key": "india",
     "mode": "Remote",
     "url": "https://himalayas.app/companies/frost-sullivan/jobs/business-development-executive-health-care?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-27T17:28:28+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Business Development Executive– ICT",
-    "company": "Frost & Sullivan",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/frost-sullivan/jobs/business-development-executive-ict?utm_source=api",
     "source": "Himalayas",
     "categories": [
       "marketing",
@@ -22015,34 +21922,6 @@
   },
   {
     "type": "job",
-    "title": "Business Development Executive– Defence",
-    "company": "Frost & Sullivan",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/frost-sullivan/jobs/business-development-executive-defence?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-20T13:54:15+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Bengali Audio Transcription Raters",
     "company": "Welocalize",
     "location": "India",
@@ -22094,34 +21973,6 @@
     "reasons": [
       "Content match",
       "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Business Development Executive– Auto/Industrial​",
-    "company": "Frost & Sullivan",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/frost-sullivan/jobs/business-development-executive-auto-industrial?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-20T03:59:19+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal",
       "India signal"
     ]
   },
@@ -23273,34 +23124,6 @@
   },
   {
     "type": "job",
-    "title": "Director – Strategic Business Development – Defence",
-    "company": "Frost & Sullivan",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/frost-sullivan/jobs/director-strategic-business-development-defence?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-27T17:28:28+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 38,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "SOC Analyst",
     "company": "Owens & Minor",
     "location": "India",
@@ -23441,18 +23264,18 @@
   },
   {
     "type": "job",
-    "title": "Account Executive, Gig Economy",
-    "company": "SentiLink",
+    "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+    "company": "Saviynt",
     "location": "US Only",
     "location_key": "remote",
     "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
+    "url": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
     "source": "Remote OK",
     "categories": [
-      "sales",
-      "design"
+      "marketing",
+      "sales"
     ],
-    "posted_at": "2026-12-11T03:20:19+00:00",
+    "posted_at": "2026-12-17T00:00:12+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": "",
@@ -23462,65 +23285,36 @@
     "experience": "fresher",
     "score": 37,
     "reasons": [
-      "Sales match",
+      "Marketing match",
       "Fresher-friendly signal",
       "Remote"
     ]
   },
   {
     "type": "job",
-    "title": "Account Executive, Retail",
-    "company": "SentiLink",
-    "location": "US Only",
-    "location_key": "remote",
+    "title": "Artemis - AI Data Rater Specialist Italian- V2",
+    "company": "Welo Global",
+    "location": "India",
+    "location_key": "india",
     "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
-    "source": "Remote OK",
+    "url": "https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-specialist-italian-v2?utm_source=api",
+    "source": "Himalayas",
     "categories": [
-      "sales",
-      "design"
+      "social"
     ],
-    "posted_at": "2026-12-11T03:00:20+00:00",
-    "salary": "",
+    "posted_at": "2026-12-17T21:51:36+00:00",
+    "salary": "4–4 USD / hourly",
     "stipend": "",
-    "employment_type": "",
+    "employment_type": "Contractor",
     "applicants": null,
     "industry": "",
     "function": "",
     "experience": "fresher",
-    "score": 37,
+    "score": 36,
     "reasons": [
-      "Sales match",
+      "Social match",
       "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Account Executive, Insurance",
-    "company": "SentiLink",
-    "location": "US Only",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
-    "source": "Remote OK",
-    "categories": [
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-12-11T02:40:20+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 37,
-    "reasons": [
-      "Sales match",
-      "Fresher-friendly signal",
-      "Remote"
+      "India signal"
     ]
   },
   {
@@ -24343,6 +24137,62 @@
   },
   {
     "type": "job",
+    "title": "Senior Software Engineer (UI/UX)",
+    "company": "FinStrat Management",
+    "location": "Asia",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+    "source": "Remote OK",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2026-12-17T05:20:06+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 33,
+    "reasons": [
+      "Marketing match",
+      "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Frontend Engineer (React",
+    "company": "FinStrat Management",
+    "location": "Latin America",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+    "source": "Remote OK",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2026-12-17T05:00:08+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 33,
+    "reasons": [
+      "Marketing match",
+      "Remote"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Senior Business Development Manager - DSX",
     "company": "NVIDIA",
     "location": "US Only",
@@ -24763,30 +24613,164 @@
   },
   {
     "type": "job",
-    "title": "Senior Accounting Manager",
-    "company": "Metabase",
-    "location": "US Only",
-    "location_key": "remote",
+    "title": "Associate Staff Engineer (Microsoft Power Automate)",
+    "company": "Nagarro",
+    "location": "India",
+    "location_key": "india",
     "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
-    "source": "Remote OK",
+    "url": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate?utm_source=api",
+    "source": "Himalayas",
     "categories": [
-      "marketing",
-      "operations"
+      "design"
     ],
-    "posted_at": "2026-12-11T14:20:08+00:00",
+    "posted_at": "2026-12-18T03:42:11+00:00",
     "salary": "",
     "stipend": "",
-    "employment_type": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 32,
+    "reasons": [
+      "Design match",
+      "Early-career signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Trainee, Capital Payables",
+    "company": "Saks OFF 5TH",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-capital-payables?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing"
+    ],
+    "posted_at": "2026-12-18T03:28:11+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
     "applicants": null,
     "industry": "",
     "function": "",
     "experience": "fresher",
-    "score": 33,
+    "score": 32,
     "reasons": [
       "Marketing match",
       "Fresher-friendly signal",
-      "Remote"
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Associate, Risk Operation",
+    "company": "Saks OFF 5TH",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/saks-off-5th/jobs/associate-risk-operation?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing"
+    ],
+    "posted_at": "2026-12-18T03:25:31+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 32,
+    "reasons": [
+      "Marketing match",
+      "Early-career signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+    "company": "Volga Partners",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2026-12-18T02:05:33+00:00",
+    "salary": "28–30 USD / hourly",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 32,
+    "reasons": [
+      "Design match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Workday Senior/Principal Consultant-Benefits",
+    "company": "Kognitiv Inc.",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/kognitiv-inc/jobs/workday-senior-principal-consultant-benefits?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2026-12-18T01:48:20+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 32,
+    "reasons": [
+      "Design match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Consultant - Enterprise Analytics Delivery",
+    "company": "Trinity Life Sciences",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/trinity-life-sciences/jobs/consultant-enterprise-analytics-delivery?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "sales"
+    ],
+    "posted_at": "2026-12-17T21:57:02+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 32,
+    "reasons": [
+      "Sales match",
+      "Fresher-friendly signal",
+      "India signal"
     ]
   },
   {
@@ -31513,6 +31497,32 @@
   },
   {
     "type": "job",
+    "title": "Accounting Specialist - Fully Remote | Upto $120/hr",
+    "company": "Mercor",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-120-hr?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2026-12-18T01:59:27+00:00",
+    "salary": "80–120 USD / hourly",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 26,
+    "reasons": [
+      "Design match",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Freelance Architect – FSI / FAR Specialist (Mumbai Region)",
     "company": "Talking Lands",
     "location": "India",
@@ -31768,32 +31778,6 @@
     "score": 26,
     "reasons": [
       "Other match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Project Coordinator - IT Projects",
-    "company": "GSSTech Group",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/gsstech-group/jobs/project-coordinator-it-projects?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "operations"
-    ],
-    "posted_at": "2026-11-20T07:54:52+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "unknown",
-    "score": 26,
-    "reasons": [
-      "Operations match",
       "India signal"
     ]
   },
@@ -32120,6 +32104,32 @@
     "reasons": [
       "Operations match",
       "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Investment Finance Expert - Valuation",
+    "company": "Mercor",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/mercor/jobs/investment-finance-expert-valuation-1123104706?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2026-12-18T05:11:56+00:00",
+    "salary": "100–100 USD / hourly",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 22,
+    "reasons": [
+      "Design match",
+      "India signal"
     ]
   },
   {
@@ -34969,32 +34979,6 @@
       "design"
     ],
     "posted_at": "2026-11-21T04:31:25+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 22,
-    "reasons": [
-      "Design match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior ServiceNow Developer",
-    "company": "ProArch",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/proarch/jobs/senior-servicenow-developer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-11-20T13:34:55+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": "Contractor",
