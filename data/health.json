@@ -1,20 +1,21 @@
 {
-  "updated_at": "2026-12-18T21:59:17.349347+00:00",
-  "total_fetched": 3331,
-  "total_clean": 3293,
-  "published": 3293,
+  "updated_at": "2026-12-19T05:12:45.706430+00:00",
+  "total_fetched": 1256,
+  "total_clean": 1256,
+  "published": 1256,
   "sources": {
     "Remote OK": {
       "status": "ok",
-      "items": 100
+      "items": 99
     },
     "Jobicy": {
       "status": "ok",
       "items": 100
     },
     "Himalayas India": {
-      "status": "ok",
-      "items": 3131
+      "status": "error",
+      "items": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "Hopin": {
       "status": "error",
