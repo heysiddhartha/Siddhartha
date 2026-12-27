@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T21:50:11.269081+00:00",
-  "total_fetched": 3201,
-  "total_clean": 3165,
-  "published": 3165,
+  "updated_at": "2026-12-27T05:45:14.321763+00:00",
+  "total_fetched": 1336,
+  "total_clean": 1336,
+  "published": 1336,
   "sources": {
     "Remote OK": {
       "status": "ok",
@@ -13,8 +13,9 @@
       "items": 100
     },
     "Himalayas India": {
-      "status": "ok",
-      "items": 3001
+      "status": "error",
+      "items": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "Hopin": {
       "status": "error",
