@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T19:51:04.855932+00:00",
-  "total_fetched": 3184,
-  "total_clean": 3142,
-  "published": 3142,
+  "updated_at": "2027-01-01T06:55:30.206329+00:00",
+  "total_fetched": 3183,
+  "total_clean": 3141,
+  "published": 3141,
   "sources": {
     "Remote OK": {
       "status": "ok",
@@ -14,7 +14,7 @@
     },
     "Himalayas India": {
       "status": "ok",
-      "items": 2984
+      "items": 2983
     },
     "Hopin": {
       "status": "error",
