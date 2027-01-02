@@ -793,6 +793,39 @@
   },
   {
     "type": "job",
+    "title": "Account Executive - Enterprise - Healthcare",
+    "company": "Elevenlabs",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174489-account-executive-enterprise-healthcare",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "creator",
+      "sales",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-02T02:41:35+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 74,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Enterprise Account Director, Department of Defense",
     "company": "Yubico Inc.",
     "location": "US Only",
@@ -1030,37 +1063,6 @@
     ],
     "posted_at": "2026-12-30T06:26:51+00:00",
     "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 72,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Performance Marketer, ChatGPT Ads",
-    "company": "vidIQ",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/vidiq/jobs/performance-marketer-chatgpt-ads?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "creator",
-      "design"
-    ],
-    "posted_at": "2026-12-28T22:30:12+00:00",
-    "salary": "36000–80000 USD / annual",
     "stipend": "",
     "employment_type": "Full Time",
     "applicants": null,
@@ -2223,26 +2225,26 @@
   },
   {
     "type": "job",
-    "title": "Summer Internship: Partner Event Marketing",
-    "company": "Cologix, Inc.",
+    "title": "Senior PR Manager",
+    "company": "Walker Sands",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174270-summer-internship-partner-event-marketing",
+    "url": "https://jobicy.com/jobs/174410-senior-pr-manager",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "content",
       "social",
+      "creator",
       "sales",
-      "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T14:32:27+00:00",
-    "salary": "23–23 USD / hourly",
+    "posted_at": "2027-01-01T20:42:48+00:00",
+    "salary": "61000–71250 USD / yearly",
     "stipend": "",
     "employment_type": [
-      "Internship"
+      "Full-Time"
     ],
     "applicants": null,
     "industry": "",
@@ -2256,12 +2258,12 @@
   },
   {
     "type": "job",
-    "title": "Summer Internship - Marketing",
-    "company": "Cologix, Inc.",
+    "title": "GTM Engineer",
+    "company": "Walker Sands",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174264-summer-internship-marketing",
+    "url": "https://jobicy.com/jobs/174394-gtm-engineer",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -2271,41 +2273,8 @@
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T14:31:57+00:00",
-    "salary": "23–23 USD / hourly",
-    "stipend": "",
-    "employment_type": [
-      "Internship"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 70,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Global Director, Total Rewards",
-    "company": "Babylist",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174246-global-director-total-rewards",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:07:21+00:00",
-    "salary": "189475–241000 USD / yearly",
+    "posted_at": "2027-01-01T20:40:45+00:00",
+    "salary": "80000–100000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -2535,6 +2504,36 @@
       "Content match",
       "Fresher-friendly signal",
       "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "L1 Customer Support Specialist- Night shift (EMEA and US hours)",
+    "company": "Freightos",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/freightos/jobs/l1-customer-support-specialist-night-shift-emea-and-us-hours?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "content",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T19:51:09+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 66,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
     ]
   },
   {
@@ -3919,22 +3918,22 @@
   },
   {
     "type": "job",
-    "title": "Principal Associate Compliance Manager",
-    "company": "Mission Lane",
+    "title": "Deal Operations Strategist",
+    "company": "Elevenlabs",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174233-principal-associate-compliance-manager",
+    "url": "https://jobicy.com/jobs/174482-deal-operations-strategist",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "content",
       "creator",
       "sales",
-      "operations"
+      "operations",
+      "design"
     ],
-    "posted_at": "2027-01-01T12:31:40+00:00",
-    "salary": "87325–113523 USD / yearly",
+    "posted_at": "2027-01-02T02:41:26+00:00",
+    "salary": "",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -3951,22 +3950,22 @@
   },
   {
     "type": "job",
-    "title": "Associate Account Executive",
-    "company": "Common Thread Collective",
+    "title": "Associate Media Relations Director",
+    "company": "Walker Sands",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174225-associate-account-executive-2",
+    "url": "https://jobicy.com/jobs/174388-associate-media-relations-director",
     "source": "Jobicy",
     "categories": [
       "marketing",
+      "content",
       "social",
       "sales",
-      "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T12:31:11+00:00",
-    "salary": "60000–70000 USD / yearly",
+    "posted_at": "2027-01-01T20:40:40+00:00",
+    "salary": "85000–106000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -4445,36 +4444,6 @@
   },
   {
     "type": "job",
-    "title": "Business Development Manager – High-Ticket Appointment Setting (AI-Assisted)",
-    "company": "WeboConnect",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/weboconnect/jobs/business-development-manager-high-ticket-appointment-setting-ai-assisted?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2026-12-30T04:46:51+00:00",
-    "salary": "30000–50000 INR / monthly",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 62,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Sales Engineer East- Municipal",
     "company": "Hach",
     "location": "India",
@@ -4489,36 +4458,6 @@
       "design"
     ],
     "posted_at": "2026-12-29T12:09:26+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 62,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Sr. Data Engineer",
-    "company": "phData",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/phdata/jobs/sr-data-engineer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "content",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-12-29T00:32:28+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": "Full Time",
@@ -8405,22 +8344,22 @@
   },
   {
     "type": "job",
-    "title": "Head of Marketing Operations, Firefox Marketing",
-    "company": "Mozilla",
+    "title": "Key Accounts Director",
+    "company": "Okta",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174218-head-of-marketing-operations-firefox-marketing",
+    "url": "https://jobicy.com/jobs/174480-key-accounts-director",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "social",
       "creator",
-      "operations",
+      "sales",
       "design"
     ],
-    "posted_at": "2027-01-01T12:22:39+00:00",
-    "salary": "152000–238000 USD / yearly",
+    "posted_at": "2027-01-02T02:41:22+00:00",
+    "salary": "356000–534000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -8437,12 +8376,12 @@
   },
   {
     "type": "job",
-    "title": "Community Engagement Manager, Data Centers (Ohio)",
-    "company": "Anthropic",
-    "location": "USA",
+    "title": "Recruiter, Sales (APJ)",
+    "company": "GitLab",
+    "location": "Australia,  Singapore",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174211-community-engagement-manager-data-centers-ohio",
+    "url": "https://jobicy.com/jobs/174473-recruiter-sales-apj-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -8451,8 +8390,8 @@
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T10:23:13+00:00",
-    "salary": "265000–295000 USD / yearly",
+    "posted_at": "2027-01-02T01:56:00+00:00",
+    "salary": "",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -8469,108 +8408,12 @@
   },
   {
     "type": "job",
-    "title": "Community Engagement Manager, Data Centers (Montana & Utah)",
-    "company": "Anthropic",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174208-community-engagement-manager-data-centers-montana-utah",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:22:55+00:00",
-    "salary": "265000–295000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 60,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Community Engagement Manager, Data Centers (Louisiana)",
-    "company": "Anthropic",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174204-community-engagement-manager-data-centers-louisiana",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:22:33+00:00",
-    "salary": "265000–295000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 60,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Director, Global Alliances – Accenture",
-    "company": "Ping Identity",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174172-director-global-alliances-accenture-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T08:21:41+00:00",
-    "salary": "200000–215000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 60,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Global Partner Program Director",
+    "title": "EMEA Partner & Alliances Lead",
     "company": "LaunchDarkly",
-    "location": "USA",
+    "location": "EMEA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174169-global-partner-program-director",
+    "url": "https://jobicy.com/jobs/174469-emea-partner-alliances-lead-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -8579,8 +8422,104 @@
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T08:21:36+00:00",
-    "salary": "221900–339020 USD / yearly",
+    "posted_at": "2027-01-02T01:55:22+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 60,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Sr. Product Manager - Revenue Cycle Management",
+    "company": "PointClickCare",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174422-sr-product-manager-revenue-cycle-management",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T21:57:40+00:00",
+    "salary": "132400–165500 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 60,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Sr. Manager, Paid Media",
+    "company": "Noodle",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174416-sr-manager-paid-media",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T21:57:16+00:00",
+    "salary": "105000–115000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 60,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Head of B2B Sales",
+    "company": "CookUnity",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174413-head-of-b2b-sales-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T21:57:13+00:00",
+    "salary": "230000–280000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -9043,36 +8982,6 @@
     "score": 58,
     "reasons": [
       "Marketing match",
-      "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "IT Solutions Analyst (Universal Robots, Bangalore - India) (Remote, India, IN)",
-    "company": "Teradyne",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/teradyne/jobs/it-solutions-analyst-universal-robots-bangalore-india-remote-india-in?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-11-29T16:42:49+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 58,
-    "reasons": [
-      "Social match",
       "Early-career signal",
       "India signal"
     ]
@@ -10479,64 +10388,6 @@
   },
   {
     "type": "job",
-    "title": "Specialist, Editorial Developer",
-    "company": "Pearson",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/pearson/jobs/specialist-editorial-developer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "content",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-11-19T16:43:17+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 56,
-    "reasons": [
-      "Content match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Restaurant Technology Specialist",
-    "company": "Ume Intelligence, Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/ume-intelligence-inc/jobs/restaurant-technology-specialist?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2026-11-19T16:42:41+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 56,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Digital & CRM Executive",
     "company": "99brightminds",
     "location": "India",
@@ -10624,229 +10475,12 @@
   },
   {
     "type": "job",
-    "title": "Sales Executive",
-    "company": "Common Thread Collective",
+    "title": "Associate General Counsel",
+    "company": "Pair Team",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174236-sales-executive-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:31:45+00:00",
-    "salary": "90000–110000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Account Executive, Automotive",
-    "company": "Conversica",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174230-account-executive-automotive-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2027-01-01T12:31:15+00:00",
-    "salary": "95000–120000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Core Enterprise Account Executive EST/CST",
-    "company": "Samsara",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174223-core-enterprise-account-executive-est-cst-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:23:01+00:00",
-    "salary": "222400–278000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Core Account Executive",
-    "company": "Samsara",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174220-core-account-executive",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:22:42+00:00",
-    "salary": "222400–278000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Contract and Billing Specialist - USA",
-    "company": "Samsara",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174216-contract-and-billing-specialist-usa-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:22:36+00:00",
-    "salary": "84787–128250 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Executive Communications Lead",
-    "company": "Mozilla",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174213-executive-communications-lead",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:22:32+00:00",
-    "salary": "116000–183000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Content Marketing Strategist (Canada)",
-    "company": "Brafton",
-    "location": "Canada",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174188-content-marketing-strategist-canada",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:15:40+00:00",
-    "salary": "80000–95000 CAD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 54,
-    "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Executive Assistant",
-    "company": "Ping Identity",
-    "location": "Australia",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174180-executive-assistant",
+    "url": "https://jobicy.com/jobs/174392-associate-general-counsel",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -10854,8 +10488,8 @@
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T08:22:37+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T20:40:42+00:00",
+    "salary": "215000–240000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -10867,68 +10501,6 @@
     "score": 54,
     "reasons": [
       "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Release Strategist, Professional Services",
-    "company": "LaunchDarkly",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174178-release-strategist-professional-services-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T08:22:34+00:00",
-    "salary": "154100–235400 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 54,
-    "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Enterprise Account Executive",
-    "company": "Ping Identity",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174176-enterprise-account-executive-9",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T08:22:10+00:00",
-    "salary": "112000–140000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 54,
-    "reasons": [
-      "Social match",
       "Fresher-friendly signal"
     ]
   },
@@ -12370,6 +11942,35 @@
     "reasons": [
       "Marketing match",
       "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Sr Network Architect",
+    "company": "Harris",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/harris/jobs/sr-network-architect?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T14:41:36+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 52,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal",
+      "India signal"
     ]
   },
   {
@@ -20262,35 +19863,6 @@
   },
   {
     "type": "job",
-    "title": "Senior Business Development Manager - Domestic Water Treatment",
-    "company": "Global Water Solutions",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/global-water-solutions/jobs/senior-business-development-manager-domestic-water-treatment?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2026-11-19T16:42:34+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 52,
-    "reasons": [
-      "Marketing match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Associate Technical Program Manager",
     "company": "BrowserStack",
     "location": "India",
@@ -20784,21 +20356,21 @@
   },
   {
     "type": "job",
-    "title": "New Business Case Management Specialist - Mandarin Speaking",
-    "company": "National Life Insurance Company",
+    "title": "Enterprise Partnership Sales Representative",
+    "company": "LendingTree",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174323-new-business-case-management-specialist-mandarin-speaking-2",
+    "url": "https://jobicy.com/jobs/174491-enterprise-partnership-sales-representative",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "content",
       "social",
+      "sales",
       "design"
     ],
-    "posted_at": "2027-01-01T16:30:41+00:00",
-    "salary": "18–27 USD / hourly",
+    "posted_at": "2027-01-02T02:42:00+00:00",
+    "salary": "70000–90000  / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -20806,29 +20378,29 @@
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "junior",
+    "experience": "fresher",
     "score": 50,
     "reasons": [
       "Marketing match",
-      "Early-career signal"
+      "Fresher-friendly signal"
     ]
   },
   {
     "type": "job",
-    "title": "VP Consultant Relations - Texas & Southeast",
-    "company": "Lantern",
+    "title": "Cybersecurity Consultant - USA",
+    "company": "CloudSEK",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174321-vp-consultant-relations-texas-southeast",
+    "url": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "content",
       "social",
-      "sales"
+      "operations"
     ],
-    "posted_at": "2027-01-01T16:30:39+00:00",
+    "posted_at": "2027-01-02T02:41:34+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -20846,105 +20418,12 @@
   },
   {
     "type": "job",
-    "title": "Engineering Manager",
-    "company": "Kin Insurance",
-    "location": "USA",
+    "title": "Channel Sales Manager - SEA",
+    "company": "CloudSEK",
+    "location": "APAC",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174317-engineering-manager-3",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:56:59+00:00",
-    "salary": "140000–190000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Licensed Customer Service Agent (10am - 7pm CST)",
-    "company": "Kin Insurance",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174314-licensed-customer-service-agent-10am-7pm-cst",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:56:54+00:00",
-    "salary": "50000–50000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Bilingual Licensed Customer Service Agent (8am - 5pm CST)",
-    "company": "Kin Insurance",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174311-bilingual-licensed-customer-service-agent-8am-5pm-cst",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:56:49+00:00",
-    "salary": "52000–52000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Head of Sales",
-    "company": "Formic",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174284-head-of-sales",
+    "url": "https://jobicy.com/jobs/174481-channel-sales-manager-sea",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -20952,348 +20431,7 @@
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T14:36:34+00:00",
-    "salary": "150000–205000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Engagement Manager",
-    "company": "Aviatrix",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174254-senior-engagement-manager-3",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:31:21+00:00",
-    "salary": "135024–158852 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Project Architect V - Healthcare",
-    "company": "CannonDesign",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174251-project-architect-v-healthcare",
-    "source": "Jobicy",
-    "categories": [
-      "content",
-      "social",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:07:58+00:00",
-    "salary": "111615–139545 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Content match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Mechanical III",
-    "company": "CannonDesign",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174248-mechanical-iii",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:07:41+00:00",
-    "salary": "79990–99940 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Corporate Finance Manager",
-    "company": "Babylist",
-    "location": "Canada",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174239-corporate-finance-manager-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:07:09+00:00",
-    "salary": "147000–176375 CAD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Channel Account Manager",
-    "company": "HackerOne",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174235-senior-channel-account-manager",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:31:44+00:00",
-    "salary": "114000–139000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Machine Learning Engineer",
-    "company": "Mozilla",
-    "location": "Canada",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174221-senior-machine-learning-engineer",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "content",
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:22:44+00:00",
-    "salary": "115000–170000 CAD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Chief of Staff to CTO",
-    "company": "Dropbox",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174209-chief-of-staff-to-cto",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:22:57+00:00",
-    "salary": "158400–241200 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Revenue Accounting Manager | United States | Remote",
-    "company": "Grafana Labs",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174193-revenue-accounting-manager-united-states-remote",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:16:27+00:00",
-    "salary": "125000–152000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Software Engineer, Internally Deployed Products",
-    "company": "ClickUp",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:15:42+00:00",
-    "salary": "160000–210000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Account Manager, Japan",
-    "company": "StackAdapt",
-    "location": "Japan",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174186-account-manager-japan-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:12:23+00:00",
-    "salary": "10964800–15076600 JPY / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 50,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Principal Solutions Architect, Japan",
-    "company": "Nebius",
-    "location": "Japan",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174182-principal-solutions-architect-japan",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T09:38:08+00:00",
+    "posted_at": "2027-01-02T02:41:24+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -21311,22 +20449,53 @@
   },
   {
     "type": "job",
-    "title": "Marketing Lead - US",
-    "company": "Airalo",
+    "title": "Sr. Sales Operations Analyst",
+    "company": "Samsara",
+    "location": "Mexico",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174471-sr-sales-operations-analyst-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-02T01:55:25+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 50,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Content Creator and Podcast Host",
+    "company": "PeakMetrics",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174171-marketing-lead-us",
+    "url": "https://jobicy.com/jobs/174466-content-creator-and-podcast-host",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "content",
+      "social",
       "creator",
-      "sales",
       "design"
     ],
-    "posted_at": "2027-01-01T08:21:39+00:00",
-    "salary": "",
+    "posted_at": "2027-01-02T00:41:20+00:00",
+    "salary": "80000–95000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -21342,12 +20511,43 @@
   },
   {
     "type": "job",
-    "title": "Channel Account Manager",
-    "company": "Ping Identity",
+    "title": "Sr. Security Operations Manager",
+    "company": "Carrot",
+    "location": "Anywhere",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:07:57+00:00",
+    "salary": "167000–187000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 50,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Lifecycle Marketing Manager",
+    "company": "CookUnity",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174167-channel-account-manager",
+    "url": "https://jobicy.com/jobs/174420-senior-lifecycle-marketing-manager",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -21355,8 +20555,101 @@
       "sales",
       "design"
     ],
-    "posted_at": "2027-01-01T08:21:34+00:00",
-    "salary": "88000–132000 USD / yearly",
+    "posted_at": "2027-01-01T21:57:39+00:00",
+    "salary": "145000–154000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 50,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Principal Engineering Manager, AI Care",
+    "company": "Pair Team",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174404-principal-engineering-manager-ai-care-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T20:41:45+00:00",
+    "salary": "225000–250000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 50,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Trader, Programmatic",
+    "company": "Anteriad",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174396-senior-trader-programmatic-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-01T20:41:16+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 50,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "SaaS Business Development Representative (m/f/d)",
+    "company": "Buynomics",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174357-saas-business-development-representative-m-f-d",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-01T18:30:57+00:00",
+    "salary": "52000–65000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -23115,37 +22408,6 @@
   },
   {
     "type": "job",
-    "title": "Senior Growth Manager, Demand",
-    "company": "Liftoff",
-    "location": "Canada",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174190-senior-growth-manager-demand",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:16:07+00:00",
-    "salary": "125000–150000 CAD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 46,
-    "reasons": [
-      "Marketing match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Account Executive - Strategic Sales",
     "company": "BrowserStack",
     "location": "India",
@@ -24518,62 +23780,6 @@
   },
   {
     "type": "job",
-    "title": "Paid Search Specialist (Google Ads)",
-    "company": "Measure Marketing Results Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/measure-marketing-results-inc/jobs/paid-search-specialist-google-ads?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "content",
-      "design"
-    ],
-    "posted_at": "2026-11-19T16:48:35+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 46,
-    "reasons": [
-      "Marketing match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Talent Acquisition & Operations Specialist, Remote, India",
-    "company": "PulseiD",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/pulseid/jobs/talent-acquisition-operations-specialist-remote-india?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "social",
-      "operations"
-    ],
-    "posted_at": "2026-11-19T16:43:17+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 46,
-    "reasons": [
-      "Marketing match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Associate Imaging Research Specialist",
     "company": "Perceptive",
     "location": "India",
@@ -24602,20 +23808,20 @@
   },
   {
     "type": "job",
-    "title": "Care Experience Specialist",
-    "company": "Charlie Health",
-    "location": "USA",
+    "title": "Sales Account Executive Enterprise- Expansion",
+    "company": "Zscaler",
+    "location": "Germany",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174324-care-experience-specialist",
+    "url": "https://jobicy.com/jobs/174477-sales-account-executive-enterprise-expansion-2",
     "source": "Jobicy",
     "categories": [
+      "marketing",
       "sales",
-      "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T16:30:43+00:00",
-    "salary": "45000–55000 USD / yearly",
+    "posted_at": "2027-01-02T02:02:33+00:00",
+    "salary": "",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -24626,27 +23832,27 @@
     "experience": "fresher",
     "score": 44,
     "reasons": [
-      "Sales match",
+      "Marketing match",
       "Fresher-friendly signal"
     ]
   },
   {
     "type": "job",
-    "title": "Territory Sales Specialist, Twin Cities, Minneapolis",
-    "company": "Juul Labs",
-    "location": "USA",
+    "title": "Enterprise Account Executive, Growth | Remote | Netherlands",
+    "company": "Grafana Labs",
+    "location": "Netherlands",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174305-territory-sales-specialist-twin-cities-minneapolis-2",
+    "url": "https://jobicy.com/jobs/174475-enterprise-account-executive-growth-remote-netherlands-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
+      "social",
       "sales",
-      "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T14:41:29+00:00",
-    "salary": "58000–68000 USD / yearly",
+    "posted_at": "2027-01-02T02:01:56+00:00",
+    "salary": "205000–245000 EUR / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -24662,12 +23868,12 @@
   },
   {
     "type": "job",
-    "title": "DTC Growth Strategist",
-    "company": "Common Thread Collective",
+    "title": "Account Executive (Enterprise)",
+    "company": "PeakMetrics",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174232-dtc-growth-strategist-2",
+    "url": "https://jobicy.com/jobs/174459-account-executive-enterprise-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -24675,8 +23881,8 @@
       "sales",
       "design"
     ],
-    "posted_at": "2027-01-01T12:31:18+00:00",
-    "salary": "120000–150000 USD / yearly",
+    "posted_at": "2027-01-02T00:40:52+00:00",
+    "salary": "137000–155000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -27592,6 +26798,34 @@
   },
   {
     "type": "job",
+    "title": "Windows Directory Services – Support Engineer",
+    "company": "Vivantify Technology Solutions India Pvt. Ltd.",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/windows-directory-services-support-engineer?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T17:21:49+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 42,
+    "reasons": [
+      "Marketing match",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Senior Medical Writer (Abstracts, Manuscripts)",
     "company": "Syneos Health India Private Limited",
     "location": "India",
@@ -28427,34 +27661,6 @@
     "reasons": [
       "Sales match",
       "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Product Designer- Brand Experience",
-    "company": "Spreetail Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/spreetail-inc/jobs/senior-product-designer-brand-experience?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "content",
-      "design"
-    ],
-    "posted_at": "2026-12-28T23:21:00+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
       "India signal"
     ]
   },
@@ -37028,90 +36234,6 @@
   },
   {
     "type": "job",
-    "title": "Detection & Response Engineer",
-    "company": "TechBiz Global",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/techbiz-global/jobs/detection-response-engineer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "content",
-      "operations"
-    ],
-    "posted_at": "2026-11-19T16:47:02+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 42,
-    "reasons": [
-      "Content match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "National Technical Manager (Layer)",
-    "company": "Kemin",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/kemin/jobs/national-technical-manager-layer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "sales"
-    ],
-    "posted_at": "2026-11-19T16:44:03+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Principal Forward Deployed Engineer",
-    "company": "Nasuni",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/nasuni/jobs/principal-forward-deployed-engineer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "content",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2026-11-19T16:43:17+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 42,
-    "reasons": [
-      "Content match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Oracle Fusion Functional Consultant - EPM",
     "company": "Highstreet",
     "location": "India",
@@ -37247,34 +36369,6 @@
     "score": 42,
     "reasons": [
       "Marketing match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "QA Automation Engineer",
-    "company": "Valtech",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/valtech-us/jobs/qa-automation-engineer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing",
-      "design"
-    ],
-    "posted_at": "2026-11-19T16:42:41+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 42,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
       "India signal"
     ]
   },
@@ -37644,20 +36738,80 @@
   },
   {
     "type": "job",
-    "title": "VP, Strategic Accounts – West",
-    "company": "Lantern",
+    "title": "Regional Alliance Manager, Enterprise West",
+    "company": "Okta",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174325-vp-strategic-accounts-west",
+    "url": "https://jobicy.com/jobs/174487-regional-alliance-manager-enterprise-west",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-02T02:41:32+00:00",
+    "salary": "200000–308000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 40,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Technical Manager (Kuala Lumpur, Malaysia)",
+    "company": "Ajax Systems",
+    "location": "Malaysia",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-02T01:56:02+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 40,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Network Program Manager",
+    "company": "Salsify",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174450-senior-network-program-manager",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "content",
-      "sales"
+      "operations"
     ],
-    "posted_at": "2027-01-01T16:30:44+00:00",
-    "salary": "",
+    "posted_at": "2027-01-02T00:07:54+00:00",
+    "salary": "100300–118000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -37674,83 +36828,23 @@
   },
   {
     "type": "job",
-    "title": "Lead Business Analyst – Freelance",
-    "company": "Lingaro",
-    "location": "Poland",
+    "title": "Product Design Lead",
+    "company": "Carrot",
+    "location": "Anywhere",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174307-lead-business-analyst-freelance",
+    "url": "https://jobicy.com/jobs/174448-product-design-lead-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "social",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2027-01-01T15:39:11+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 40,
-    "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Summer Internship: Solutions Engineering",
-    "company": "Cologix, Inc.",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174272-summer-internship-solutions-engineering",
-    "source": "Jobicy",
-    "categories": [
-      "sales",
-      "operations",
+      "content",
       "design"
     ],
-    "posted_at": "2027-01-01T14:32:29+00:00",
-    "salary": "",
+    "posted_at": "2027-01-02T00:07:50+00:00",
+    "salary": "145000–170000 USD / yearly",
     "stipend": "",
     "employment_type": [
-      "Internship"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 40,
-    "reasons": [
-      "Sales match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Summer Internship: Business Intelligence & Data Analytics",
-    "company": "Cologix, Inc.",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174267-summer-internship-business-intelligence-data-analytics",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2027-01-01T14:31:58+00:00",
-    "salary": "23–23 USD / hourly",
-    "stipend": "",
-    "employment_type": [
-      "Internship"
+      "Full-Time"
     ],
     "applicants": null,
     "industry": "",
@@ -37764,53 +36858,23 @@
   },
   {
     "type": "job",
-    "title": "Summer Internship - Data Center AI and Software Development",
-    "company": "Cologix, Inc.",
+    "title": "Managed Services Consultant",
+    "company": "Salsify",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174258-summer-internship-data-center-ai-and-software-development",
-    "source": "Jobicy",
-    "categories": [
-      "sales",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:31:25+00:00",
-    "salary": "23–23 USD / hourly",
-    "stipend": "",
-    "employment_type": [
-      "Internship"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 40,
-    "reasons": [
-      "Sales match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Summer Internship - Business Development",
-    "company": "Cologix, Inc.",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174255-summer-internship-business-development",
+    "url": "https://jobicy.com/jobs/174445-managed-services-consultant-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "sales",
+      "content",
       "operations"
     ],
-    "posted_at": "2027-01-01T14:31:23+00:00",
-    "salary": "23–23 USD / hourly",
+    "posted_at": "2027-01-02T00:07:47+00:00",
+    "salary": "68000–80000 USD / yearly",
     "stipend": "",
     "employment_type": [
-      "Internship"
+      "Full-Time"
     ],
     "applicants": null,
     "industry": "",
@@ -37824,20 +36888,20 @@
   },
   {
     "type": "job",
-    "title": "VP, Strategic Alliances - USA",
-    "company": "EDB",
+    "title": "SVP, Product Management – Data Products & Strategy",
+    "company": "PointClickCare",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174250-vp-strategic-alliances-usa",
+    "url": "https://jobicy.com/jobs/174425-svp-product-management-data-products-strategy",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "social",
       "sales",
-      "design"
+      "operations"
     ],
-    "posted_at": "2027-01-01T14:07:43+00:00",
+    "posted_at": "2027-01-01T21:58:13+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -37854,20 +36918,20 @@
   },
   {
     "type": "job",
-    "title": "Director, Human Resources Business Partnerships",
-    "company": "CannonDesign",
+    "title": "Staff Product Manager, Shopping Experience",
+    "company": "CookUnity",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174243-director-human-resources-business-partnerships",
+    "url": "https://jobicy.com/jobs/174423-staff-product-manager-shopping-experience-2",
     "source": "Jobicy",
     "categories": [
       "social",
-      "sales",
+      "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T14:07:16+00:00",
-    "salary": "136800–171000 USD / yearly",
+    "posted_at": "2027-01-01T21:57:42+00:00",
+    "salary": "180000–220000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -37884,20 +36948,80 @@
   },
   {
     "type": "job",
-    "title": "Principal Counsel, Litigation and Regulatory",
-    "company": "AppLovin",
+    "title": "Senior Construction Manager",
+    "company": "CookUnity",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174241-principal-counsel-litigation-and-regulatory",
+    "url": "https://jobicy.com/jobs/174417-senior-construction-manager-2",
+    "source": "Jobicy",
+    "categories": [
+      "social",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T21:57:18+00:00",
+    "salary": "140000–175000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 40,
+    "reasons": [
+      "Social match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Sr. Director, Technical Support & Integrations",
+    "company": "iSpot",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174406-sr-director-technical-support-integrations",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "content",
-      "social"
+      "sales",
+      "operations",
+      "design"
     ],
-    "posted_at": "2027-01-01T14:07:12+00:00",
-    "salary": "188325–230175 USD / yearly",
+    "posted_at": "2027-01-01T20:41:46+00:00",
+    "salary": "185647–243193 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Part-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 40,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Technical Account Manager",
+    "company": "Veriff",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174393-technical-account-manager-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-01T20:40:43+00:00",
+    "salary": "",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -37914,21 +37038,20 @@
   },
   {
     "type": "job",
-    "title": "Business Development Representative (BDR/SDR), Automotive",
-    "company": "Conversica",
+    "title": "Program Manager",
+    "company": "Fieldguide",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174234-business-development-representative-bdr-sdr-automotive-2",
+    "url": "https://jobicy.com/jobs/174385-program-manager-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "social",
       "sales",
       "operations"
     ],
-    "posted_at": "2027-01-01T12:31:42+00:00",
-    "salary": "60000–70000 USD / yearly",
+    "posted_at": "2027-01-01T19:55:15+00:00",
+    "salary": "189000–209000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -37936,20 +37059,51 @@
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "mid",
+    "experience": "fresher",
     "score": 40,
     "reasons": [
-      "Marketing match"
+      "Marketing match",
+      "Fresher-friendly signal"
     ]
   },
   {
     "type": "job",
-    "title": "Senior Revenue Operations Manager",
-    "company": "SEON",
+    "title": "Strategic Account Manager, Contract Services - CRO & CDMO (US EST based)",
+    "company": "Sapio Sciences",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174197-senior-revenue-operations-manager",
+    "url": "https://jobicy.com/jobs/174384-strategic-account-manager-contract-services-cro-cdmo-us-est-based",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "operations"
+    ],
+    "posted_at": "2027-01-01T19:52:55+00:00",
+    "salary": "150000–170000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 40,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Staff Product Manager, AI Management",
+    "company": "Kong Inc.",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174376-staff-product-manager-ai-management",
     "source": "Jobicy",
     "categories": [
       "marketing",
@@ -37957,8 +37111,8 @@
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T10:22:00+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T19:52:43+00:00",
+    "salary": "200000–220000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -37974,21 +37128,51 @@
   },
   {
     "type": "job",
-    "title": "Head of Procurement",
-    "company": "LaunchDarkly",
+    "title": "Senior Associate Product Manager",
+    "company": "Solace",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174174-head-of-procurement",
+    "url": "https://jobicy.com/jobs/174361-senior-associate-product-manager-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "social",
       "operations",
       "design"
     ],
-    "posted_at": "2027-01-01T08:22:07+00:00",
-    "salary": "158000–241340 USD / yearly",
+    "posted_at": "2027-01-01T18:31:01+00:00",
+    "salary": "95000–130000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 40,
+    "reasons": [
+      "Marketing match",
+      "Early-career signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Lead Copywriter, Performance TV",
+    "company": "hims &#038; hers",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174354-lead-copywriter-performance-tv",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "content",
+      "creator",
+      "design"
+    ],
+    "posted_at": "2027-01-01T18:30:52+00:00",
+    "salary": "160000–185000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -38000,6 +37184,36 @@
     "score": 40,
     "reasons": [
       "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Staff Design Engineer - Americas",
+    "company": "Ashby",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174352-staff-design-engineer-americas-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "design"
+    ],
+    "posted_at": "2027-01-01T17:55:39+00:00",
+    "salary": "250000–295000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 40,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
     ]
   },
   {
@@ -40781,6 +39995,63 @@
   },
   {
     "type": "job",
+    "title": "Temporary Accounts Payable Executive",
+    "company": "adm Group",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/adm-group/jobs/temporary-accounts-payable-executive?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "other"
+    ],
+    "posted_at": "2027-01-01T20:55:39+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Temporary",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 36,
+    "reasons": [
+      "Other match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Solutions Engineer",
+    "company": "Kong Inc.",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174382-senior-solutions-engineer-3",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-01T19:52:52+00:00",
+    "salary": "220000–250000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 36,
+    "reasons": [
+      "Marketing match",
+      "Early-career signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Docketing Specialist",
     "company": "Brady",
     "location": "India",
@@ -41942,33 +41213,6 @@
   },
   {
     "type": "job",
-    "title": "Pandas Specialist",
-    "company": "SME Careers",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/sme-careers/jobs/pandas-specialist?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-12-03T00:59:04+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "unknown",
-    "score": 36,
-    "reasons": [
-      "Operations match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "GitHub Specialist",
     "company": "SME Careers",
     "location": "India",
@@ -43103,136 +42347,19 @@
   },
   {
     "type": "job",
-    "title": "Founding Account Executive, Detroit",
-    "company": "Flowhub",
+    "title": "Commerical Account Executive",
+    "company": "Kong Inc.",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174319-founding-account-executive-detroit",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:57:19+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 34,
-    "reasons": [
-      "Social match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Founding Account Executive, Boston",
-    "company": "Flowhub",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174316-founding-account-executive-boston",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:56:57+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 34,
-    "reasons": [
-      "Social match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Founding Account Executive, San Francisco",
-    "company": "Flowhub",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174313-founding-account-executive-san-francisco",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:56:52+00:00",
-    "salary": "90000–90000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 34,
-    "reasons": [
-      "Social match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Founding Account Executive, Los Angeles",
-    "company": "Flowhub",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174309-founding-account-executive-los-angeles",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T15:56:47+00:00",
-    "salary": "90000–90000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 34,
-    "reasons": [
-      "Social match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Account Executive - Public Sector (FedCiv)",
-    "company": "EDB",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174240-senior-account-executive-public-sector-fedciv",
+    "url": "https://jobicy.com/jobs/174386-commerical-account-executive",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "social",
       "sales"
     ],
-    "posted_at": "2027-01-01T14:07:10+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T19:55:25+00:00",
+    "salary": "100000–250000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -43240,39 +42367,11 @@
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "mid",
+    "experience": "fresher",
     "score": 34,
     "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Account Executive, Acquisition",
-    "company": "Dropbox",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174200-account-executive-acquisition",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:22:03+00:00",
-    "salary": "175400–267000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 34,
-    "reasons": [
-      "Marketing match"
+      "Marketing match",
+      "Fresher-friendly signal"
     ]
   },
   {
@@ -47365,6 +46464,60 @@
   },
   {
     "type": "job",
+    "title": "AI Operations Associate",
+    "company": "Wintermeyer Ventures",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/ai-operations-associate?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-01T19:43:38+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 32,
+    "reasons": [
+      "Operations match",
+      "Early-career signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Database and AI Support Engineer",
+    "company": "ArangoDB",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "social",
+      "operations"
+    ],
+    "posted_at": "2027-01-01T15:38:44+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 32,
+    "reasons": [
+      "Social match",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Quality Assurance and User Acceptance Testing Analyst",
     "company": "Citibank (Switzerland) AG",
     "location": "India",
@@ -47684,33 +46837,6 @@
     "score": 32,
     "reasons": [
       "Social match",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Launch Lead, India: AI oral exams or AI job interviews (monthly pay + bonuses)",
-    "company": "NOUS AI, Inc.",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-india-ai-oral-exams-or-ai-job-interviews-monthly-pay-bonuses?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "marketing"
-    ],
-    "posted_at": "2026-12-30T12:07:58+00:00",
-    "salary": "7500–15000 INR / monthly",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 32,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal",
       "India signal"
     ]
   },
@@ -48089,33 +47215,6 @@
     "reasons": [
       "Other match",
       "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "FBS SAP PaPM Developer",
-    "company": "Capgemini Technology Services",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-sap-papm-developer?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "operations",
-      "design"
-    ],
-    "posted_at": "2026-12-28T23:47:20+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 32,
-    "reasons": [
-      "Operations match",
       "India signal"
     ]
   },
@@ -52495,6 +51594,33 @@
   },
   {
     "type": "job",
+    "title": "Technical Success Manager",
+    "company": "Cycode",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/cycode/jobs/technical-success-manager?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "sales"
+    ],
+    "posted_at": "2026-12-10T02:06:22+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Full Time",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 32,
+    "reasons": [
+      "Sales match",
+      "Fresher-friendly signal",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
     "title": "Sr Statistical Programmer",
     "company": "Syneos Health India Private Limited",
     "location": "India",
@@ -54083,33 +53209,6 @@
     "reasons": [
       "Design match",
       "Early-career signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Founding SDR",
-    "company": "The Cognitive",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/the-cognitive/jobs/founding-sdr?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "social",
-      "sales"
-    ],
-    "posted_at": "2026-12-03T22:10:18+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 32,
-    "reasons": [
-      "Social match",
       "India signal"
     ]
   },
@@ -57841,33 +56940,6 @@
   },
   {
     "type": "job",
-    "title": "Network Security Engineer",
-    "company": "FireMon",
-    "location": "India",
-    "location_key": "india",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/firemon/jobs/network-security-engineer-8200232605?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-11-19T16:43:03+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 32,
-    "reasons": [
-      "Design match",
-      "Fresher-friendly signal",
-      "India signal"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Lead Support Engineer",
     "company": "Fluent Commerce",
     "location": "India",
@@ -58192,77 +57264,19 @@
   },
   {
     "type": "job",
-    "title": "Applied Scientist II - Advertiser Optimization",
-    "company": "Instacart",
-    "location": "Canada",
+    "title": "VIP & Institutional Sales",
+    "company": "Binance",
+    "location": "Australia",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174303-applied-scientist-ii-advertiser-optimization-2",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "operations",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:41:12+00:00",
-    "salary": "154000–162500 CAD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 30,
-    "reasons": [
-      "Social match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Summer Internship - IT Project Management / Analyst",
-    "company": "Cologix, Inc.",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174261-summer-internship-it-project-management-analyst",
-    "source": "Jobicy",
-    "categories": [
-      "sales",
-      "operations"
-    ],
-    "posted_at": "2027-01-01T14:31:55+00:00",
-    "salary": "23–23 USD / hourly",
-    "stipend": "",
-    "employment_type": [
-      "Internship"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 30,
-    "reasons": [
-      "Sales match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "VP, Architecture",
-    "company": "D2L",
-    "location": "Canada",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174245-vp-architecture",
+    "url": "https://jobicy.com/jobs/174479-vip-institutional-sales",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "design"
+      "sales"
     ],
-    "posted_at": "2027-01-01T14:07:19+00:00",
-    "salary": "180000–260000 CAD / yearly",
+    "posted_at": "2027-01-02T02:26:12+00:00",
+    "salary": "",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -58279,139 +57293,487 @@
   },
   {
     "type": "job",
-    "title": "Content Marketing Writer (Contract)",
-    "company": "Intro",
+    "title": "Senior Engineering Manager",
+    "company": "Vonage",
+    "location": "Poland",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174478-senior-engineering-manager",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "design"
+    ],
+    "posted_at": "2027-01-02T02:25:52+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Principal Sales Engineer - France",
+    "company": "Zscaler",
+    "location": "France",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174476-principal-sales-engineer-france-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-02T02:02:14+00:00",
+    "salary": "112875–161250 EUR / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Professional Services Technical Architect, EMEA",
+    "company": "GitLab",
+    "location": "France,  Spain",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174472-professional-services-technical-architect-emea-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-02T01:55:43+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Customer Experience Manager",
+    "company": "PeakMetrics",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174244-content-marketing-writer-contract",
+    "url": "https://jobicy.com/jobs/174468-customer-experience-manager",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales"
+    ],
+    "posted_at": "2027-01-02T00:41:36+00:00",
+    "salary": "120000–130000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Account Manager, Enterprise",
+    "company": "Dandy",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174465-account-manager-enterprise-4",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "operations"
+    ],
+    "posted_at": "2027-01-02T00:41:19+00:00",
+    "salary": "100000–100000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Enterprise Sales Development Representative",
+    "company": "PeakMetrics",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174463-enterprise-sales-development-representative",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social",
+      "sales"
+    ],
+    "posted_at": "2027-01-02T00:40:55+00:00",
+    "salary": "70000–80000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Software Engineer, Reliability",
+    "company": "Temporal Technologies",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174460-senior-software-engineer-reliability",
+    "source": "Jobicy",
+    "categories": [
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:40:53+00:00",
+    "salary": "176000–231000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Operations match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Account Manager, SMB (Clinical Experience)",
+    "company": "Dandy",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174457-account-manager-smb-clinical-experience",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:40:50+00:00",
+    "salary": "75000–75000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Platform Architect, US",
+    "company": "Temporal Technologies",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174456-senior-platform-architect-us",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:40:48+00:00",
+    "salary": "126000–165375 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Solutions Engineer, Cyber Security",
+    "company": "DeleteMe",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174455-solutions-engineer-cyber-security",
+    "source": "Jobicy",
+    "categories": [
+      "content",
+      "sales"
+    ],
+    "posted_at": "2027-01-02T00:40:46+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Content match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Insurance Product Manager, Property",
+    "company": "Lemonade",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174446-senior-insurance-product-manager-property-5",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:07:49+00:00",
+    "salary": "140000–160000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Solutions Engineer, SLED",
+    "company": "Serval",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174444-solutions-engineer-sled",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "sales",
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:07:45+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior GTM Recruiter",
+    "company": "Talentful",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174436-senior-gtm-recruiter",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social"
+    ],
+    "posted_at": "2027-01-01T22:41:17+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior PCBA Design Engineer",
+    "company": "Apptronik",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174434-senior-pcba-design-engineer",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "design"
+    ],
+    "posted_at": "2027-01-01T22:40:48+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Technical Recruiter",
+    "company": "Talentful",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174430-senior-technical-recruiter",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "social"
+    ],
+    "posted_at": "2027-01-01T22:40:43+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 30,
+    "reasons": [
+      "Marketing match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Sr. DevOps Engineer",
+    "company": "Cyware",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174412-sr-devops-engineer-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T21:57:11+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Supervising Psychotherapist",
+    "company": "Limbic",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174403-supervising-psychotherapist",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "content",
-      "design"
-    ],
-    "posted_at": "2027-01-01T14:07:18+00:00",
-    "salary": "50–100 USD / hourly",
-    "stipend": "",
-    "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 30,
-    "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Security Engineer, Incident Response",
-    "company": "HackerOne",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174231-senior-security-engineer-incident-response",
-    "source": "Jobicy",
-    "categories": [
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:31:17+00:00",
-    "salary": "143000–202000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 30,
-    "reasons": [
-      "Social match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Principal Cloud Engineer, GCP",
-    "company": "Brain Co.",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174229-principal-cloud-engineer-gcp",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:31:14+00:00",
-    "salary": "226000–283000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 30,
-    "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Recruiting Operations Associate",
-    "company": "Casa",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174228-recruiting-operations-associate",
-    "source": "Jobicy",
-    "categories": [
-      "sales",
       "operations"
     ],
-    "posted_at": "2027-01-01T12:31:12+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T20:41:43+00:00",
+    "salary": "72000–72000 USD / yearly",
     "stipend": "",
     "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 30,
-    "reasons": [
-      "Sales match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Senior Software Engineer",
-    "company": "BigID",
-    "location": "Argentina",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174217-senior-software-engineer-4",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "design"
-    ],
-    "posted_at": "2027-01-01T12:22:37+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
+      "Part-Time"
     ],
     "applicants": null,
     "industry": "",
@@ -58424,20 +57786,20 @@
   },
   {
     "type": "job",
-    "title": "Regional Sales Manager - Midwest",
-    "company": "BigID",
+    "title": "Lead Financial Analyst",
+    "company": "Upwork",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174212-regional-sales-manager-midwest",
+    "url": "https://jobicy.com/jobs/174398-lead-financial-analyst",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "social",
       "sales"
     ],
-    "posted_at": "2027-01-01T12:22:31+00:00",
-    "salary": "150000–165000 USD / yearly",
+    "posted_at": "2027-01-01T20:41:17+00:00",
+    "salary": "127000–152500 CAD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -58453,48 +57815,19 @@
   },
   {
     "type": "job",
-    "title": "Business Development Representative, DBX Agent Cloud",
-    "company": "Dropbox",
-    "location": "Canada",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174205-business-development-representative-dbx-agent-cloud",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "sales",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:22:35+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 30,
-    "reasons": [
-      "Marketing match"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Enterprise Sales Director",
-    "company": "Chili Piper",
+    "title": "Scientific Solutions Consultant",
+    "company": "Sapio Sciences",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174194-enterprise-sales-director",
+    "url": "https://jobicy.com/jobs/174379-scientific-solutions-consultant",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "sales",
       "operations"
     ],
-    "posted_at": "2027-01-01T10:21:56+00:00",
+    "posted_at": "2027-01-01T19:52:49+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -58511,19 +57844,19 @@
   },
   {
     "type": "job",
-    "title": "Technical Project Manager (Managed Kubernetes)",
-    "company": "Nebius",
-    "location": "Europe",
+    "title": "Senior Data Analyst, Supply",
+    "company": "SeatGeek",
+    "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174184-technical-project-manager-managed-kubernetes-2",
+    "url": "https://jobicy.com/jobs/174378-senior-data-analyst-supply",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "operations"
+      "sales"
     ],
-    "posted_at": "2027-01-01T09:40:24+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T19:52:47+00:00",
+    "salary": "108000–157000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -58540,19 +57873,20 @@
   },
   {
     "type": "job",
-    "title": "Supply Chain Manager",
-    "company": "Nebius",
-    "location": "APAC",
+    "title": "Regional Business Director, Southeast",
+    "company": "Xenon Pharmaceuticals Inc.",
+    "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174183-supply-chain-manager",
+    "url": "https://jobicy.com/jobs/174363-regional-business-director-southeast",
     "source": "Jobicy",
     "categories": [
       "marketing",
+      "sales",
       "operations"
     ],
-    "posted_at": "2027-01-01T09:40:10+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T18:31:29+00:00",
+    "salary": "240000–265000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -58560,37 +57894,7 @@
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "fresher",
-    "score": 30,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Insurance Producer - Attleboro, MA",
-    "company": "Horace Mann Educators Corporation",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174179-insurance-producer-attleboro-ma",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "social",
-      "sales"
-    ],
-    "posted_at": "2027-01-01T08:22:35+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "unknown",
+    "experience": "mid",
     "score": 30,
     "reasons": [
       "Marketing match"
@@ -58598,28 +57902,28 @@
   },
   {
     "type": "job",
-    "title": "Insurance Producer - Atlanta, GA",
-    "company": "Horace Mann Educators Corporation",
+    "title": "Product Manager",
+    "company": "hims &#038; hers",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174175-insurance-producer-atlanta-ga",
+    "url": "https://jobicy.com/jobs/174362-product-manager-8",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "social",
-      "sales"
+      "operations",
+      "design"
     ],
-    "posted_at": "2027-01-01T08:22:08+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T18:31:27+00:00",
+    "salary": "200000–225000 USD / yearly",
     "stipend": "",
     "employment_type": [
-      "Contract"
+      "Full-Time"
     ],
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "unknown",
+    "experience": "mid",
     "score": 30,
     "reasons": [
       "Marketing match"
@@ -58627,28 +57931,57 @@
   },
   {
     "type": "job",
-    "title": "Insurance Agent - Baldwin Park, CA",
-    "company": "Horace Mann Educators Corporation",
+    "title": "Regional Business Director, South Central",
+    "company": "Xenon Pharmaceuticals Inc.",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174170-insurance-agent-baldwin-park-ca-3",
+    "url": "https://jobicy.com/jobs/174355-regional-business-director-south-central",
     "source": "Jobicy",
     "categories": [
       "marketing",
-      "social",
-      "sales"
+      "sales",
+      "operations"
     ],
-    "posted_at": "2027-01-01T08:21:38+00:00",
-    "salary": "",
+    "posted_at": "2027-01-01T18:30:54+00:00",
+    "salary": "240000–265000 USD / yearly",
     "stipend": "",
     "employment_type": [
-      "Contract"
+      "Full-Time"
     ],
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "unknown",
+    "experience": "mid",
+    "score": 30,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Product Manager",
+    "company": "Solace",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174353-product-manager-7",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "operations",
+      "design"
+    ],
+    "posted_at": "2027-01-01T18:30:51+00:00",
+    "salary": "140000–195000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
     "score": 30,
     "reasons": [
       "Marketing match"
@@ -64257,19 +63590,19 @@
   },
   {
     "type": "job",
-    "title": "Account Executive, Field Sales",
-    "company": "Fin",
+    "title": "Senior Account Executive, Majors",
+    "company": "Temporal Technologies",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174214-account-executive-field-sales-2",
+    "url": "https://jobicy.com/jobs/174467-senior-account-executive-majors",
     "source": "Jobicy",
     "categories": [
-      "sales",
-      "design"
+      "marketing",
+      "sales"
     ],
-    "posted_at": "2027-01-01T12:22:34+00:00",
-    "salary": "100000–140000 USD / yearly",
+    "posted_at": "2027-01-02T00:41:22+00:00",
+    "salary": "175000–175000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -64280,22 +63613,22 @@
     "experience": "mid",
     "score": 24,
     "reasons": [
-      "Sales match"
+      "Marketing match"
     ]
   },
   {
     "type": "job",
-    "title": "Member Support Specialist",
-    "company": "Fruitful Ventures",
+    "title": "Executive Search Researcher",
+    "company": "Talentful",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174195-member-support-specialist-2",
+    "url": "https://jobicy.com/jobs/174439-executive-search-researcher",
     "source": "Jobicy",
     "categories": [
-      "design"
+      "marketing"
     ],
-    "posted_at": "2027-01-01T10:21:58+00:00",
+    "posted_at": "2027-01-01T22:41:22+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -64307,25 +63640,53 @@
     "experience": "fresher",
     "score": 24,
     "reasons": [
-      "Design match",
+      "Marketing match",
       "Fresher-friendly signal"
     ]
   },
   {
     "type": "job",
-    "title": "Enterprise Account Executive",
-    "company": "Standard Template Labs",
-    "location": "Germany,  UK",
+    "title": "Nurse Educator & Quality Assurance Specialist (Contractor)",
+    "company": "Everlywell",
+    "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174181-enterprise-account-executive-10",
+    "url": "https://jobicy.com/jobs/174427-nurse-educator-quality-assurance-specialist-contractor",
     "source": "Jobicy",
     "categories": [
-      "sales",
       "operations"
     ],
-    "posted_at": "2027-01-01T09:27:15+00:00",
-    "salary": "160000–160000 USD / yearly",
+    "posted_at": "2027-01-01T22:40:41+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Contract"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 24,
+    "reasons": [
+      "Operations match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Benefits and Leave Specialist",
+    "company": "Noodle",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174411-benefits-and-leave-specialist",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "operations"
+    ],
+    "posted_at": "2027-01-01T21:57:09+00:00",
+    "salary": "70000–85000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -64336,7 +63697,35 @@
     "experience": "mid",
     "score": 24,
     "reasons": [
-      "Sales match"
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Business process, SOX Manager/Senior Manager and AI Specialist - Contractor",
+    "company": "Fieldguide",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174380-business-process-sox-manager-senior-manager-and-ai-specialist-contractor",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-01T19:52:50+00:00",
+    "salary": "60–80 USD / hourly",
+    "stipend": "",
+    "employment_type": [
+      "Contract"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 24,
+    "reasons": [
+      "Design match",
+      "Fresher-friendly signal"
     ]
   },
   {
@@ -64692,33 +64081,6 @@
   },
   {
     "type": "job",
-    "title": "Czech Voice Actor - Freelance AI Trainer Project",
-    "company": "Invisible Technologies",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/inv/jobs/czech-voice-actor-freelance-ai-trainer-project?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-12-29T23:25:43+00:00",
-    "salary": "6–65 USD / hourly",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 23,
-    "reasons": [
-      "Design match",
-      "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Voice Actor - Freelance AI Trainer Project",
     "company": "Invisible Technologies",
     "location": "Worldwide / Remote",
@@ -64989,87 +64351,6 @@
   },
   {
     "type": "job",
-    "title": "Estonian Voice Actor - Freelance AI Trainer Project",
-    "company": "Invisible Technologies",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/inv/jobs/estonian-voice-actor-freelance-ai-trainer-project?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-12-29T23:03:13+00:00",
-    "salary": "6–65 USD / hourly",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 23,
-    "reasons": [
-      "Design match",
-      "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Finnish Voice Actor - Freelance AI Trainer Project",
-    "company": "Invisible Technologies",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/inv/jobs/finnish-voice-actor-freelance-ai-trainer-project?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-12-29T23:03:05+00:00",
-    "salary": "6–65 USD / hourly",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 23,
-    "reasons": [
-      "Design match",
-      "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Latvian Voice Actor - Freelance AI Trainer Project",
-    "company": "Invisible Technologies",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/inv/jobs/latvian-voice-actor-freelance-ai-trainer-project?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-12-29T23:01:53+00:00",
-    "salary": "6–65 USD / hourly",
-    "stipend": "",
-    "employment_type": "Full Time",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 23,
-    "reasons": [
-      "Design match",
-      "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
     "title": "Senior Compliance & Risk Advisor, EMEA",
     "company": "Fiserv",
     "location": "UK Only",
@@ -65172,33 +64453,6 @@
     "score": 23,
     "reasons": [
       "Operations match",
-      "Fresher-friendly signal",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Welsh Voice Actor - Freelance AI Trainer Project",
-    "company": "Invisible Technologies",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "design"
-    ],
-    "posted_at": "2026-12-27T21:24:47+00:00",
-    "salary": "6–65 USD / hourly",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 23,
-    "reasons": [
-      "Design match",
       "Fresher-friendly signal",
       "Remote"
     ]
@@ -65821,33 +65075,6 @@
     "score": 23,
     "reasons": [
       "Operations match",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "VP, AI Safety",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-    "source": "Remote OK",
-    "categories": [
-      "social",
-      "design"
-    ],
-    "posted_at": "2026-12-23T05:00:22+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 23,
-    "reasons": [
-      "Social match",
       "Remote"
     ]
   },
@@ -72059,6 +71286,84 @@
       "Operations match",
       "Fresher-friendly signal",
       "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Sourcing Professionals: Evaluate Category Management Scenarios",
+    "company": "Terac",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/terac/jobs/sourcing-professionals-evaluate-category-management-scenarios?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-02T02:15:39+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 22,
+    "reasons": [
+      "Operations match",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Accounts Payable Professionals: Review Realistic Invoice Scenarios",
+    "company": "Terac",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/terac/jobs/accounts-payable-professionals-review-realistic-invoice-scenarios?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-02T01:47:10+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 22,
+    "reasons": [
+      "Operations match",
+      "India signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Medical Expert – Dermatology",
+    "company": "Turing",
+    "location": "India",
+    "location_key": "india",
+    "mode": "Remote",
+    "url": "https://himalayas.app/companies/turing/jobs/medical-expert-dermatology-5673914200?utm_source=api",
+    "source": "Himalayas",
+    "categories": [
+      "other"
+    ],
+    "posted_at": "2027-01-01T21:28:31+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "Contractor",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 22,
+    "reasons": [
+      "Other match",
+      "India signal"
     ]
   },
   {
@@ -80253,103 +79558,19 @@
   },
   {
     "type": "job",
-    "title": "International Remote Bassa Interpreter",
-    "company": "Language Services Associates",
+    "title": "L1 Support Engineer - Spanish Bilingual",
+    "company": "Instructure",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174318-international-remote-bassa-interpreter-2",
-    "source": "Jobicy",
-    "categories": [
-      "social"
-    ],
-    "posted_at": "2027-01-01T15:57:17+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 20,
-    "reasons": [
-      "Social match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
-    "company": "Language Services Associates",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174315-international-audio-video-remote-mandarin-cantonese-interpreter",
-    "source": "Jobicy",
-    "categories": [
-      "social"
-    ],
-    "posted_at": "2027-01-01T15:56:55+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 20,
-    "reasons": [
-      "Social match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "International Audio/Video Remote Karen and Thai Interpreter",
-    "company": "Language Services Associates",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174312-international-audio-video-remote-karen-and-thai-interpreter-2",
-    "source": "Jobicy",
-    "categories": [
-      "social"
-    ],
-    "posted_at": "2027-01-01T15:56:50+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": [
-      "Contract"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 20,
-    "reasons": [
-      "Social match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Principal Engineer, AI Agents, Harnesses and Applied AI",
-    "company": "Rush Street Interactive",
-    "location": "Canada,  USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174242-principal-engineer-ai-agents-harnesses-and-applied-ai",
+    "url": "https://jobicy.com/jobs/174486-l1-support-engineer-spanish-bilingual-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "design"
     ],
-    "posted_at": "2027-01-01T14:07:14+00:00",
-    "salary": "184239–241814 USD / yearly",
+    "posted_at": "2027-01-02T02:41:31+00:00",
+    "salary": "18–21 USD / hourly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -80357,7 +79578,7 @@
     "applicants": null,
     "industry": "",
     "function": "",
-    "experience": "mid",
+    "experience": "unknown",
     "score": 20,
     "reasons": [
       "Marketing match"
@@ -80365,46 +79586,18 @@
   },
   {
     "type": "job",
-    "title": "Principal Financial Analyst, Financial Planning & Analysis",
-    "company": "Mission Lane",
-    "location": "USA",
+    "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+    "company": "Smartsheet",
+    "location": "Bulgaria",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174237-principal-financial-analyst-financial-planning-analysis",
-    "source": "Jobicy",
-    "categories": [
-      "marketing"
-    ],
-    "posted_at": "2027-01-01T12:31:58+00:00",
-    "salary": "118000–135000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 20,
-    "reasons": [
-      "Marketing match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Creative Technologist",
-    "company": "Superside",
-    "location": "LATAM",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174202-creative-technologist",
+    "url": "https://jobicy.com/jobs/174470-software-engineer-mobile-ios-remote-eligible-in-bulgaria-2",
     "source": "Jobicy",
     "categories": [
       "marketing",
       "design"
     ],
-    "posted_at": "2027-01-01T10:22:05+00:00",
+    "posted_at": "2027-01-02T01:55:24+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -80421,47 +79614,47 @@
   },
   {
     "type": "job",
-    "title": "CMC & Manufacturing Lead, Life Sciences",
-    "company": "Anthropic",
+    "title": "Staff Software Engineer, Test Systems & Tooling",
+    "company": "Temporal Technologies",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174199-cmc-manufacturing-lead-life-sciences",
+    "url": "https://jobicy.com/jobs/174464-staff-software-engineer-test-systems-tooling",
     "source": "Jobicy",
     "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-02T00:40:57+00:00",
+    "salary": "212000–278250 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 20,
+    "reasons": [
+      "Design match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Director of Multifamily Partnerships",
+    "company": "Lemonade",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174451-director-of-multifamily-partnerships-3",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
       "sales"
     ],
-    "posted_at": "2027-01-01T10:22:02+00:00",
-    "salary": "300000–320000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "fresher",
-    "score": 20,
-    "reasons": [
-      "Sales match",
-      "Fresher-friendly signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Principal Frontend Engineer",
-    "company": "ClickUp",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174192-principal-frontend-engineer-2",
-    "source": "Jobicy",
-    "categories": [
-      "marketing",
-      "design"
-    ],
-    "posted_at": "2027-01-01T10:16:09+00:00",
-    "salary": "250000–300000 USD / yearly",
+    "posted_at": "2027-01-02T00:07:55+00:00",
+    "salary": "215000–240000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -80477,17 +79670,45 @@
   },
   {
     "type": "job",
-    "title": "Lead Engineer (South Korea)",
-    "company": "BJAK",
-    "location": "South Korea",
+    "title": "Telehealth MD with Multi-state Licensure (contract)",
+    "company": "Everlywell",
+    "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174185-lead-engineer-south-korea-2",
+    "url": "https://jobicy.com/jobs/174441-telehealth-md-with-multi-state-licensure-contract",
     "source": "Jobicy",
     "categories": [
       "design"
     ],
-    "posted_at": "2027-01-01T10:10:20+00:00",
+    "posted_at": "2027-01-01T22:41:38+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Contract"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 20,
+    "reasons": [
+      "Design match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "AWS Data Engineer (Senior)",
+    "company": "Mactores",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174437-aws-data-engineer-senior-2",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-01T22:41:19+00:00",
     "salary": "",
     "stipend": "",
     "employment_type": [
@@ -80505,18 +79726,46 @@
   },
   {
     "type": "job",
-    "title": "Lead Engineer (Vietnam)",
-    "company": "BJAK",
-    "location": "Vietnam",
+    "title": "AWS Data Engineer (Associate)",
+    "company": "Mactores",
+    "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174164-lead-engineer-vietnam-2",
+    "url": "https://jobicy.com/jobs/174431-aws-data-engineer-associate-2",
     "source": "Jobicy",
     "categories": [
       "design"
     ],
-    "posted_at": "2027-01-01T07:51:11+00:00",
+    "posted_at": "2027-01-01T22:40:45+00:00",
     "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "junior",
+    "score": 20,
+    "reasons": [
+      "Design match",
+      "Early-career signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Principal Solutions Analyst",
+    "company": "PointClickCare",
+    "location": "Canada",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174419-principal-solutions-analyst-2",
+    "source": "Jobicy",
+    "categories": [
+      "content"
+    ],
+    "posted_at": "2027-01-01T21:57:37+00:00",
+    "salary": "84800–106000 CAD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -80527,8 +79776,92 @@
     "experience": "fresher",
     "score": 20,
     "reasons": [
-      "Design match",
+      "Content match",
       "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Machine Learning Engineer",
+    "company": "SeatGeek",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174387-senior-machine-learning-engineer-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "design"
+    ],
+    "posted_at": "2027-01-01T19:55:37+00:00",
+    "salary": "145000–209000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 20,
+    "reasons": [
+      "Marketing match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Support Systems Engineer",
+    "company": "CareDx, Inc.",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174377-support-systems-engineer",
+    "source": "Jobicy",
+    "categories": [
+      "other"
+    ],
+    "posted_at": "2027-01-01T19:52:45+00:00",
+    "salary": "65000–79000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "fresher",
+    "score": 20,
+    "reasons": [
+      "Other match",
+      "Fresher-friendly signal"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Staff Forward Deployed Engineer",
+    "company": "hims &#038; hers",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174365-staff-forward-deployed-engineer-2",
+    "source": "Jobicy",
+    "categories": [
+      "marketing",
+      "design"
+    ],
+    "posted_at": "2027-01-01T18:31:32+00:00",
+    "salary": "195000–240000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 20,
+    "reasons": [
+      "Marketing match"
     ]
   },
   {
@@ -81765,129 +81098,17 @@
   },
   {
     "type": "job",
-    "title": "Clinical Admissions Therapist (New York)",
+    "title": "Clinical Admissions Therapist (Other State)",
     "company": "Charlie Health",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174332-clinical-admissions-therapist-new-york",
+    "url": "https://jobicy.com/jobs/174364-clinical-admissions-therapist-other-state",
     "source": "Jobicy",
     "categories": [
       "operations"
     ],
-    "posted_at": "2027-01-01T16:31:17+00:00",
-    "salary": "60000–75000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 16,
-    "reasons": [
-      "Operations match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Clinical Admissions Therapist (Minnesota)",
-    "company": "Charlie Health",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174331-clinical-admissions-therapist-minnesota",
-    "source": "Jobicy",
-    "categories": [
-      "operations"
-    ],
-    "posted_at": "2027-01-01T16:31:16+00:00",
-    "salary": "55000–67500 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 16,
-    "reasons": [
-      "Operations match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Clinical Admissions Therapist (Maryland)",
-    "company": "Charlie Health",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174330-clinical-admissions-therapist-maryland",
-    "source": "Jobicy",
-    "categories": [
-      "operations"
-    ],
-    "posted_at": "2027-01-01T16:31:14+00:00",
-    "salary": "60000–75000 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 16,
-    "reasons": [
-      "Operations match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Clinical Admissions Therapist (Kentucky)",
-    "company": "Charlie Health",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174329-clinical-admissions-therapist-kentucky",
-    "source": "Jobicy",
-    "categories": [
-      "operations"
-    ],
-    "posted_at": "2027-01-01T16:31:12+00:00",
-    "salary": "55000–67500 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 16,
-    "reasons": [
-      "Operations match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Clinical Admissions Therapist (Georgia)",
-    "company": "Charlie Health",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174328-clinical-admissions-therapist-georgia",
-    "source": "Jobicy",
-    "categories": [
-      "operations"
-    ],
-    "posted_at": "2027-01-01T16:30:53+00:00",
+    "posted_at": "2027-01-01T18:31:30+00:00",
     "salary": "60000–67500 USD / yearly",
     "stipend": "",
     "employment_type": [
@@ -81905,46 +81126,18 @@
   },
   {
     "type": "job",
-    "title": "Clinical Admissions Therapist (Florida)",
+    "title": "Clinical Admissions Therapist (Ohio)",
     "company": "Charlie Health",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174327-clinical-admissions-therapist-florida",
+    "url": "https://jobicy.com/jobs/174359-clinical-admissions-therapist-ohio",
     "source": "Jobicy",
     "categories": [
       "operations"
     ],
-    "posted_at": "2027-01-01T16:30:51+00:00",
+    "posted_at": "2027-01-01T18:30:59+00:00",
     "salary": "60000–67500 USD / yearly",
-    "stipend": "",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "junior",
-    "score": 16,
-    "reasons": [
-      "Operations match",
-      "Early-career signal"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Clinical Admissions Therapist (Delaware)",
-    "company": "Charlie Health",
-    "location": "USA",
-    "location_key": "other",
-    "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174326-clinical-admissions-therapist-delaware",
-    "source": "Jobicy",
-    "categories": [
-      "operations"
-    ],
-    "posted_at": "2027-01-01T16:30:50+00:00",
-    "salary": "55000–67500 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -82005,6 +81198,32 @@
     "industry": "",
     "function": "",
     "experience": "unknown",
+    "score": 13,
+    "reasons": [
+      "Design match",
+      "Remote"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Applied AI Solution Architect (Remote Opportunity)",
+    "company": "VetsEZ",
+    "location": "US Only",
+    "location_key": "remote",
+    "mode": "Remote",
+    "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+    "source": "Remote OK",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2026-12-31T20:45:02+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": "",
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
     "score": 13,
     "reasons": [
       "Design match",
@@ -86979,70 +86198,18 @@
   },
   {
     "type": "job",
-    "title": "STEM Expert",
-    "company": "micro1",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/micro1/jobs/stem-expert-5001388069?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "other"
-    ],
-    "posted_at": "2026-11-16T20:22:43+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 13,
-    "reasons": [
-      "Other match",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Hardware Expert",
-    "company": "micro1",
-    "location": "Worldwide / Remote",
-    "location_key": "remote",
-    "mode": "Remote",
-    "url": "https://himalayas.app/companies/micro1/jobs/hardware-expert?utm_source=api",
-    "source": "Himalayas",
-    "categories": [
-      "other"
-    ],
-    "posted_at": "2026-11-16T20:21:05+00:00",
-    "salary": "",
-    "stipend": "",
-    "employment_type": "Contractor",
-    "applicants": null,
-    "industry": "",
-    "function": "",
-    "experience": "mid",
-    "score": 13,
-    "reasons": [
-      "Other match",
-      "Remote"
-    ]
-  },
-  {
-    "type": "job",
-    "title": "Mobile Engineer",
-    "company": "Fin",
+    "title": "Staff MLOps Engineer",
+    "company": "Quilter",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174222-mobile-engineer-3",
+    "url": "https://jobicy.com/jobs/174490-staff-mlops-engineer",
     "source": "Jobicy",
     "categories": [
       "design"
     ],
-    "posted_at": "2027-01-01T12:22:59+00:00",
-    "salary": "125000–250000 USD / yearly",
+    "posted_at": "2027-01-02T02:41:58+00:00",
+    "salary": "180000–200000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -87058,18 +86225,18 @@
   },
   {
     "type": "job",
-    "title": "Business Development Lead",
-    "company": "Fin",
+    "title": "Product Engineer",
+    "company": "GovSignals",
     "location": "USA",
     "location_key": "other",
     "mode": "See listing",
-    "url": "https://jobicy.com/jobs/174219-business-development-lead-2",
+    "url": "https://jobicy.com/jobs/174485-product-engineer-5",
     "source": "Jobicy",
     "categories": [
-      "sales"
+      "design"
     ],
-    "posted_at": "2027-01-01T12:22:40+00:00",
-    "salary": "120000–165000 USD / yearly",
+    "posted_at": "2027-01-02T02:41:29+00:00",
+    "salary": "160000–230000 USD / yearly",
     "stipend": "",
     "employment_type": [
       "Full-Time"
@@ -87080,7 +86247,331 @@
     "experience": "mid",
     "score": 10,
     "reasons": [
+      "Design match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior ML Engineer",
+    "company": "Quilter",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174483-senior-ml-engineer-2",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-02T02:41:27+00:00",
+    "salary": "180000–200000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Design match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "CLX Car Advocate, Appraiser",
+    "company": "Lemonade",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174454-clx-car-advocate-appraiser-3",
+    "source": "Jobicy",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-02T00:10:26+00:00",
+    "salary": "61000–73500 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "unknown",
+    "score": 10,
+    "reasons": [
+      "Operations match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Personal Injury Case Manager - New Mexico",
+    "company": "Finch",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174453-personal-injury-case-manager-new-mexico",
+    "source": "Jobicy",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-02T00:10:12+00:00",
+    "salary": "60000–85000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Operations match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Personal Injury Case Manager - Illinois",
+    "company": "Finch",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174449-personal-injury-case-manager-illinois",
+    "source": "Jobicy",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-02T00:07:52+00:00",
+    "salary": "60000–85000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Operations match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Personal Injury Case Manager - Nevada",
+    "company": "Finch",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174443-personal-injury-case-manager-nevada",
+    "source": "Jobicy",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-02T00:07:44+00:00",
+    "salary": "60000–85000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Operations match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "AWS Data Engineer (Senior) (Freelancer)",
+    "company": "Mactores",
+    "location": "APAC",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-01T22:41:23+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Contract"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Design match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Certified Medical Assistant (Contract / Part Time)",
+    "company": "Everlywell",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174438-certified-medical-assistant-contract-part-time",
+    "source": "Jobicy",
+    "categories": [
+      "sales"
+    ],
+    "posted_at": "2027-01-01T22:41:20+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Contract"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "unknown",
+    "score": 10,
+    "reasons": [
       "Sales match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Nurse Practitioner (contract)",
+    "company": "Everlywell",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174433-nurse-practitioner-contract",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-01T22:40:47+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Contract"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Design match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Database Analyst, Data Operations (SQL Server)",
+    "company": "PointClickCare",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174415-database-analyst-data-operations-sql-server",
+    "source": "Jobicy",
+    "categories": [
+      "operations"
+    ],
+    "posted_at": "2027-01-01T21:57:14+00:00",
+    "salary": "84300–105400 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Operations match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior AI/ML Engineer",
+    "company": "Limbic",
+    "location": "Canada",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174399-senior-ai-ml-engineer-3",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-01T20:41:19+00:00",
+    "salary": "173000–192000 CAD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Design match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "Senior Fullstack Engineer, FanX AI",
+    "company": "SeatGeek",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174383-senior-fullstack-engineer-fanx-ai",
+    "source": "Jobicy",
+    "categories": [
+      "design"
+    ],
+    "posted_at": "2027-01-01T19:52:53+00:00",
+    "salary": "144000–209000 USD / yearly",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "mid",
+    "score": 10,
+    "reasons": [
+      "Design match"
+    ]
+  },
+  {
+    "type": "job",
+    "title": "State (Regional, West)",
+    "company": "Kalshi",
+    "location": "USA",
+    "location_key": "other",
+    "mode": "See listing",
+    "url": "https://jobicy.com/jobs/174356-state-regional-west-2",
+    "source": "Jobicy",
+    "categories": [
+      "other"
+    ],
+    "posted_at": "2027-01-01T18:30:56+00:00",
+    "salary": "",
+    "stipend": "",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "applicants": null,
+    "industry": "",
+    "function": "",
+    "experience": "unknown",
+    "score": 10,
+    "reasons": [
+      "Other match"
     ]
   }
 ]
